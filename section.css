@@ -1,0 +1,59 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+}
+header{
+    text-align: center;
+    background-color:lightgray;
+    padding: 25px;
+}
+
+.navbar{
+    display: flex;
+    width: 100%;
+    background-color: #a29d9d;
+    text-align: center;
+}
+.navbar a{
+    flex: 1;
+    text-decoration: none;
+    padding: 15px 0;
+
+}
+.navbar a:hover{
+    background-color: #716e6e;
+    color: white;
+}
+
+
+.aside{
+    width: 20%;
+    float: left;
+    padding: 10px;
+}
+.section{
+    width: 40%;
+    float: left;
+    padding: 10px;
+}
+.article{
+    width: 40%;
+    float: left;
+    padding: 10px;
+}
+.footer{
+    text-align: center;
+    background-color: lightgrey;
+    padding: 25px;
+    display: block;
+    clear: both;
+}
+.footer p{
+    margin-right: 0px;
+}
+@media  screen and (max-width:50%) {
+    aside, section, article{
+        width: 100%;
+    }
+    
+}

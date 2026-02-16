@@ -1,0 +1,21 @@
+.navbar{
+    display: flex;
+    width: 100%;
+    background-color: rgb(181, 177, 177);
+}
+.navbar a{
+    flex: 1;
+    text-align: center;
+    padding: 15px 0;
+    text-decoration: none;
+}
+.navbar a:hover{
+    background-color: rgb(140, 127, 127);
+    color: white;
+}
+.mar{
+    background-color: beige;
+    height: 50px;
+    font-size: 25px;
+    text-align: center;
+}

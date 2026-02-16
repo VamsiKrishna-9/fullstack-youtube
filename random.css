@@ -1,0 +1,22 @@
+body{
+    text-align: center;
+}
+#mybutton{
+    font-size: 3em;
+    border-radius: 5px;
+    padding: 10px;
+    
+}
+.mylabels{
+    font-size: 3em;
+    padding: 10px;
+}
+#label1{
+    background-color: aqua;
+}
+#label2{
+    background-color: bisque;
+}
+#label3{
+    background-color: aquamarine;
+}

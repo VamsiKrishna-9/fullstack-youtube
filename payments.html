@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payments</title>
+    <style>
+        body{
+            font-size: 2em;
+            font-family: Verdana;
+        }
+        #mysubmit{
+            font-size: 1em;
+        }
+    </style>
+</head>
+<body>
+    <input type="checkbox" id="mycheckbox">
+    <label>Subscribe</label><br><br>
+    <input type="radio" name="card" id="myphonepay">
+    <label>PhonePay</label><br>
+    <input type="radio" name="card" id="mygooglepay">
+    <label>GooglePay</label><br>
+    <input type="radio" name="card" id="mypaytm">
+    <label>Paytm</label><br><br>
+    <button type="submit" id="mysubmit">submit</button>
+
+    <p id="subresult"></p>
+    <p id="paymentresult"></p>
+
+    <script src="payments.js"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            h4::first-letter{
+                font-style: italic;
+                font-size: larger;
+            }
+            p::first-line{
+                background-color: yellowgreen;
+            }
+            ::selection{
+                color: blueviolet;
+                background-color: lightpink;
+            }
+            #fruits li::before{
+                
+            } 
+            #fruits li::marker{
+                content: "✅";
+            }
+            #apple::after{
+                content: "🍎";
+            }
+            #orange::after{
+                content:"🍊"
+            }
+            #banana::after{
+                content:"🍌"
+            }
+        </style>
+    </head>
+    <body>
+        <pre> <span style="background-color: tomato;">Lorem ipsum dolor sit amet consectetur, adipisicing elit. 
+            Explicabo dolorum incidunt ab! Quis optio odit voluptatibus, 
+            praesentium alias officiis libero beatae facilis, 
+            aliquid ullam reprehenderit ipsa. 
+            Aperiam ratione impedit harum!</span></pre>
+        <pre> <div style = "background-color :aquamarine">Lorem ipsum, 
+            dolor sit amet consectetur adipisicing elit. 
+            Eaque explicabo eum nam sapiente velit, 
+            quidem perferendis. 
+            Ullam, corrupti nostrum ipsum possimus sint quo natus iste nemo vitae pariatur veniam ratione!</div></pre>
+    <ul id="fruits">
+        <h4>About Fruits</h4>
+        <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut ipsam totam nesciunt officia vel consectetur nihil natus facere. Eius exercitationem quibusdam illum nesciunt accusamus hic dicta suscipit accusantium ullam cumque?</p>
+        <li id="apple">This is Apple</li>
+        <li id="orange">This is Orange</li>
+        <li id="banana">This is Banana</li>
+    </ul>
+    </body>
+</html>

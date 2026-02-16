@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Form</title>
+    <link rel="stylesheet" href="formstyle.css">
+</head>
+<body>
+    <form>
+        <h2 id="h2">Online Form </h2>
+        <div id="space">
+            <label>Title : </label>
+            
+            <label><input type="radio">Mr.</label>
+            <label><input type="radio">Ms.</label>
+            <label><input type="radio">Other</label>
+        </div>
+        <div id="space">
+            <label for="mytext">Student Name:</label>
+            <input id="mytext" type="textarea" name="mytext" required placeholder="Lebron James">
+        </div>
+        <div id="space">
+            <label for="email">Student Mail ID :</label>
+            <input type="email" name="email" required placeholder="abcd@gmail.com">
+        </div>
+            <div id="space">
+            <label for="tel">Mobile:</label>
+            <input type="tel" name="tel" required maxlength="10">
+        
+        </div>
+        <div class="dropdown" id="space">
+            <label>Select College :</label>
+            <button>Colleges</button>
+            <div class="contain">
+                <a href="">RVR & JC</a>
+                <a href="">SRM AP</a>
+                <a href="">KLU</a>
+                <a href="">AU  Vizag</a>
+        </div>
+        <div id="space">
+            <label>Applying For :</label>
+            <select>
+                <option>None</option>
+                <option>CSE</option>
+                <option>Data Science</option>
+                <option>AL & ML</option>
+                <option>Cyber Security</option>
+                <option>IOT</option>
+            </select>
+            
+        </div><br>
+        <button id="mysubmit">Submit</button>
+    </form>
+
+    
+    <script src="form.js"></script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+.dropdown button{
+    background-color: #96ddf5;
+    padding: 10px 10px;
+    font-size: larger;
+    cursor: pointer;
+}
+.contain a{
+    text-decoration: none;
+    display: block;
+    padding: 5px 15px;
+    
+}
+.dropdown .contain{
+    position: absolute;
+    background-color: aliceblue;
+    display: none;
+    min-width: 100px;
+}
+.dropdown:hover .contain{
+    display: block;
+}
+.dropdown:hover button{
+    background-color: antiquewhite;
+}
+.dropdown a:hover{
+    background-color: bisque;
+}
+.dropdown{
+    display: inline-block;
+}

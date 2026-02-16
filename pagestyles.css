@@ -1,0 +1,16 @@
+.page{
+    text-align: center;
+}
+.page a{
+    padding: 8px 15px;
+    border-radius: 5px;
+    display: inline-block;
+    text-decoration: none;
+}
+.page a:hover:not(.active){
+    background-color: rgb(124, 118, 118);
+    border-radius: 5px;
+}
+.page a.active{
+    background-color: aquamarine;
+}

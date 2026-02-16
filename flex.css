@@ -1,0 +1,57 @@
+.container{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    height: 100vh;
+    border: 5px solid black;
+    align-items: center;
+}
+.box{
+    width: 150px;
+    height: 150px;
+    font-size: 8em;
+    text-align: center;
+    border-radius: 15px;
+    margin-top: 10px;
+}
+#box1{
+    background-color: rgb(21, 184, 238);
+    transform: skew(45deg);
+    animation-name: slideleft;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate-reverse;
+}
+#box2{
+    background-color: rgb(21, 245, 21);
+    transform: scalex(2);
+    animation-name: colorchange;
+    animation-duration: 3s;
+}
+#box3{
+    background-color: rgb(237, 29, 29);
+    transform: rotate(135deg);
+    animation-name: shrink;
+    animation-duration: 2s;
+}
+#box4{
+    background-color: rgb(245, 245, 31);
+    animation-name: rotate;
+    animation-duration: 3s;
+}
+@keyframes rotate{
+    50%{transform: rotateZ(360deg);}
+}
+@keyframes shrink{
+    50%{transform: scale(0.5, 0.5);}
+}
+@keyframes colorchange{
+    0%{background-color: rgb(17, 212, 212);}
+    20%{background-color: rgb(219, 39, 204);}
+    40%{background-color: rgb(238, 227, 15);}
+    60%{background-color: rgb(232, 184, 12);}
+    80%{background-color: rgb(33, 200, 125);}
+}
+@keyframes slideleft{
+    from{transform: translateX(200%);}
+}
